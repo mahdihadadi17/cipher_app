@@ -29,10 +29,10 @@ How to Run
 ```bash
 # 1. Clone or download the file
 git clone https://github.com/your-username/cipher-tool.git
-cd cipher-tool
+cd caesarcipher_app
 
 # 2. Run the app
-python cipher_app.py
+python caesarcipher_app.py
 ```
 
 > On some Linux distros, tkinter must be installed separately:
@@ -116,9 +116,9 @@ Hello, World!
 Project Structure
 
 ```
-cipher-tool/
+caesarcipher_app/
 │
-├── cipher_app.py   # Single-file application (all logic + GUI)
+├── caesarcipher_app.py   # Single-file application (all logic + GUI)
 └── README.md       # This file
 ```
 
